@@ -9,6 +9,7 @@ I build desktop and web applications, and I enjoy helping people use them.
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [Julai Online Shop](https://github.com/G-BYTYQI/aspnet-core-online-shop) | Complete online shop: cart, Stripe payment, customer accounts and admin area (private code, presentation page) | C#, ASP.NET Core 8, MySQL, Stripe |
 | [IndusDesk Monitor](https://github.com/G-BYTYQI/csharp-wpf-react-opcua-indusdesk) | Desktop dashboard that reads live values from an OPC UA server | C#, WPF, React, OPC UA |
 | [Inventory Management (desktop)](https://github.com/G-BYTYQI/csharp-winforms-inventory-management) | Stock software: articles, warehouses, manufacturers and stock movements | C#, WinForms, SQL Server |
 | [Equipment Loans (web)](https://github.com/G-BYTYQI/php-equipment-loans) | Equipment inventory and booking with user roles, made during my internship at Greta | PHP, MySQL |
@@ -19,7 +20,7 @@ I build desktop and web applications, and I enjoy helping people use them.
 ## Skills
 
 - **Languages:** C#, JavaScript, PHP, SQL, Python, Java, R
-- **Frameworks and tools:** WPF, WinForms, React, Git
+- **Frameworks and tools:** ASP.NET Core, WPF, WinForms, React, Git
 - **Systems:** Windows Server 2022 and Active Directory (basics), Microsoft 365
 - **Spoken languages:** French, Albanian, English (B2), German (B1+)
 
