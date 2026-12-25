@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Genis Bytyqi
 
-<!--
-**G-BYTYQI/G-BYTYQI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I hold a Bachelor's degree in Computer Science (Université de Haute-Alsace) and live in Saint-Louis, right next to Basel.
+I build desktop and web applications, and I enjoy helping people use them.
 
-Here are some ideas to get you started:
+**Open to developer and IT support roles in Switzerland.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [IndusDesk Monitor](https://github.com/G-BYTYQI/csharp-wpf-react-opcua-indusdesk) | Desktop dashboard that reads live values from an OPC UA server | C#, WPF, React, OPC UA |
+| [Inventory Management (desktop)](https://github.com/G-BYTYQI/csharp-winforms-inventory-management) | Stock software: articles, warehouses, manufacturers and stock movements | C#, WinForms, SQL Server |
+| [Equipment Loans (web)](https://github.com/G-BYTYQI/php-equipment-loans) | Equipment inventory and booking with user roles, made during my internship at Greta | PHP, MySQL |
+| [Raspberry Pi Alarm](https://github.com/G-BYTYQI/python-raspberry-pi-alarm) | Alarm system with door sensor, keypad, LCD screen and camera recording | Python, Raspberry Pi |
+| [Task Manager](https://github.com/G-BYTYQI/csharp-wpf-react-task-manager) | Desktop to-do app with a React interface inside WPF | C#, WPF, React |
+| [Tic-Tac-Toe](https://github.com/G-BYTYQI/react-tic-tac-toe) | Game against a bot that uses the minimax algorithm | React, JavaScript |
+
+## Skills
+
+- **Languages:** C#, JavaScript, PHP, SQL, Python, Java, R
+- **Frameworks and tools:** WPF, WinForms, React, Git
+- **Systems:** Windows Server 2022 and Active Directory (basics), Microsoft 365
+- **Spoken languages:** French, Albanian, English (B2), German (B1+)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/genis-bytyqi) · bytyqigenispro@gmail.com
